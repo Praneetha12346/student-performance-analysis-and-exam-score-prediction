@@ -1,0 +1,15 @@
+Feature,Coefficient
+study_hours_per_day,9.526724816507837
+sleep_hours,1.994641161837776
+mental_health_rating,1.951630270480298
+exercise_frequency,1.3167791493209564
+part_time_job,0.34841766904328986
+gender,0.22025737861865424
+attendance_percentage,0.14753225563178402
+age,0.05524297380908724
+internet_quality,-0.07411078329599707
+extracurricular_participation,-0.09025650333555918
+parental_education_level,-0.29784284303127684
+diet_quality,-0.3863882545752615
+netflix_hours,-2.3214194013854836
+social_media_hours,-2.6927154037502423

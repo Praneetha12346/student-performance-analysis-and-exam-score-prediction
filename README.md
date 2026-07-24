@@ -6,7 +6,7 @@
 
 
 
-This project analyzes the relationship between students' study habits, lifestyle factors, and academic performance. Exploratory Data Analysis (EDA) is used to identify patterns in the data, followed by a Linear Regression model to predict students' exam scores.
+This project investigates how different study habits and lifestyle factors are related to students' exam performance. I used Exploratory Data Analysis (EDA) to identify patterns in the dataset and then trained a Linear Regression model to predict exam scores based on student-related features.
 
 
 
@@ -14,7 +14,7 @@ This project analyzes the relationship between students' study habits, lifestyle
 
 
 
-The dataset contains information about 1,000 students, including:
+The dataset contains information for \*\*1,000 students\*\*, including:
 
 
 
@@ -74,23 +74,29 @@ The dataset contains information about 1,000 students, including:
 
 
 
-1\. Data loading
+The project was completed in the following steps:
 
-2\. Data exploration
 
-3\. Data cleaning and preprocessing
 
-4\. Exploratory Data Analysis (EDA)
+1\. Loaded and explored the dataset.
 
-5\. Feature selection
+2\. Checked for missing values and cleaned the data.
 
-6\. Train-test split
+3\. Filled missing values in the parental education column.
 
-7\. Linear Regression model training
+4\. Encoded categorical variables using Label Encoding.
 
-8\. Model evaluation
+5\. Performed Exploratory Data Analysis (EDA) using different visualizations.
 
-9\. Feature importance analysis
+6\. Selected the input features and target variable.
+
+7\. Split the dataset into training and testing sets.
+
+8\. Trained a Linear Regression model.
+
+9\. Evaluated the model using MAE, MSE, and R² Score.
+
+10\. Analyzed feature importance using the model coefficients.
 
 
 
@@ -98,7 +104,7 @@ The dataset contains information about 1,000 students, including:
 
 
 
-The project includes visualizations for:
+The following visualizations were created during the analysis:
 
 
 
@@ -122,29 +128,51 @@ The project includes visualizations for:
 
 \* Attendance Percentage vs Exam Score
 
+\* Actual vs Predicted Exam Scores
+
+
+
+\## Key Findings
+
+
+
+Some observations from the analysis include:
+
+
+
+\* Study hours per day showed the strongest positive relationship with exam scores.
+
+\* Mental health rating had a moderate positive relationship with exam performance.
+
+\* Sleep hours and attendance showed weak positive relationships with exam scores.
+
+\* Social media usage and Netflix viewing showed weak negative relationships with exam scores.
+
+\* The Linear Regression model achieved good predictive performance on the testing data.
+
 
 
 \## Machine Learning Model
 
 
 
-A Linear Regression model was trained to predict students' exam scores.
+A \*\*Linear Regression\*\* model was trained to predict students' exam scores.
 
 
 
-\### Evaluation Metrics
+\### Model Performance
 
 
 
-\* Mean Absolute Error (MAE): 4.17
+\* \*\*Mean Absolute Error (MAE):\*\* 4.17
 
-\* Mean Squared Error (MSE): 26.41
+\* \*\*Mean Squared Error (MSE):\*\* 26.41
 
-\* R² Score: 0.897
+\* \*\*R² Score:\*\* 0.897
 
 
 
-The model achieved a high R² score, indicating strong predictive performance on the dataset.
+The Linear Regression model achieved an \*\*R² score of 0.897\*\*, meaning it explained approximately \*\*89.7% of the variation\*\* in exam scores for this dataset.
 
 
 
@@ -152,27 +180,23 @@ The model achieved a high R² score, indicating strong predictive performance on
 
 
 
-Student-Performance-Analysis-and-Exam-Score-Prediction/
+\* Student\_Wellbeing\_Academic\_Performance\_Analysis.ipynb
 
-│
+\* student\_habits\_performance.csv
 
-├── Student\_Wellbeing\_Academic\_Performance\_Analysis.ipynb
+\* feature\_importance.csv
 
-├── student\_habits\_performance.csv
+\* README.md
 
-├── feature\_importance.csv
-
-├── README.md
-
-└── images/
+\* images/
 
 
 
-
-
-\## Author
+\## About This Project
 
 
 
-Project created using Python, data analysis, visualization, and machine learning techniques as part of my portfolio.
+I created this project to practice data analysis and machine learning using Python. It gave me the opportunity to work through the full process of cleaning a dataset, exploring relationships between variables, building a prediction model, and evaluating its performance.
+
+
 
